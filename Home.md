@@ -6,3 +6,6 @@ Here you will find the Database Schema, the Wireframe, and the routes used in my
 - React
 - Flask
 - Boto3
+
+### Postgres Schema
+![Schema](https://github.com/j-grooms/Crafty/blob/master/design/Crafty_schema.jpg)
