@@ -124,8 +124,6 @@ def rate_product():
 ```py
 @store.route('/cart/items')
 def get_cart_items():
-    # id's from cookie
-    # empty the cart
     pass
 ```
 
@@ -133,12 +131,10 @@ def get_cart_items():
 ```py
 @store.route('/cart/add/<id>', methods=["POST"])
 def add_to_cart():
-    # modify cookie
     pass
 
 @store.route('/cart/remove/<id>', methods=["POST"])
 def remove_from_cart():
-    # modify cookie
     pass
 
 
