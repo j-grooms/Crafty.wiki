@@ -1,11 +1,4 @@
 ## Welcome to the Crafty wiki!
 
-Here you will find the Database Schema, the Wireframe, and the routes used in my API. 
+Here you will find the [routes used in my API](https://github.com/j-grooms/Crafty/wiki/Routes), as well as design [wireframes](https://github.com/j-grooms/Crafty/wiki/Wireframes). 
 
-### Technologies Used:
-- React
-- Flask
-- Boto3
-
-### Postgres Schema
-![Schema](https://github.com/j-grooms/Crafty/blob/master/server/design/Crafty_schema.jpg)
