@@ -1,5 +1,3 @@
-# Welcome to the Crafty wiki!
-
 # Routes
 
 ## Products Blueprint
